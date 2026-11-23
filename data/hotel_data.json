@@ -1,6 +1,6 @@
 {
   "hotel_url": "https://www.booking.com/hotel/id/arena-villa.id.html",
-  "last_updated": "2026-11-16T04:27:25.958321Z",
+  "last_updated": "2026-11-23T05:25:10.696296Z",
   "history": [
     {
       "scraped_at": "2026-03-17T00:00:00Z",
@@ -216,6 +216,11 @@
       "scraped_at": "2026-11-16T04:27:25.958321Z",
       "rating": "9.1",
       "review_count": "142 ulasan"
+    },
+    {
+      "scraped_at": "2026-11-23T05:25:10.696296Z",
+      "rating": "9.2",
+      "review_count": "145 ulasan"
     }
   ]
 }
